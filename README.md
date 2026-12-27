@@ -8,7 +8,7 @@ App tổng hợp link, số liệu và hiệu quả marketing của KALÀ KALÀ 
 python3 -m http.server 8000
 ```
 
-Mở `http://localhost:8000`, bấm **Dùng thử** để xem với số liệu giả, không cần đăng nhập và không ghi vào cơ sở dữ liệu.
+Mở `http://localhost:8000`, bấm **Xem thử với số liệu mẫu** để xem với số liệu giả, không cần đăng nhập và không ghi vào cơ sở dữ liệu.
 
 ## Kiểm thử
 
