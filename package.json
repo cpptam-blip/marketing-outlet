@@ -1,0 +1,1 @@
+{ "name": "marketing-outlet", "private": true, "type": "module", "scripts": { "test": "node tests/calc.test.js && node tests/import.test.js" } }
